@@ -1,0 +1,12 @@
+source,destination,distance
+Tunis,Sousse,140
+Tunis,Kairouan,160
+Sousse,Kairouan,90
+Sousse,Sfax,130
+Kairouan,Gafsa,200
+Sfax,Gafsa,150
+Gafsa,Tozeur,90
+Sfax,Gabes,75
+Gabes,Gafsa,130
+Tunis,ElKef,170
+ElKef,Kairouan,110
